@@ -1,0 +1,12 @@
+accelerate
+anthropic
+bitsandbytes
+datasets
+numpy
+pandas
+peft
+pydantic
+torch
+tqdm
+transformers
+trl
