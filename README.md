@@ -3,11 +3,7 @@
 This project fine-tunes Qwen3-8B on genomics-focused data using parameter-efficient fine-tuning (PEFT). The objective of this work was to create a specialized model that can perform excellent reasoning on computational genomic topics-- utilizing published papers in the field.   
 The source code is hosted on GitHub, while the trained model adapter and datasets are hosted on Hugging Face.
 
-| Resource | Link |
-| --- | --- |
-| Pretrained model | Qwen3-8B |
-| Fine-tuned adapter | Qwen3-8B-Genomics |
-| Dataset | Qwen3-8B-Genomics-Dataset |
+
 
 Model weights(PEFT adapter) and dataset files can be found on the linked Hugging Face.
 
