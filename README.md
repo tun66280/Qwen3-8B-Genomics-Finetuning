@@ -7,7 +7,7 @@ Fine-tuned adapter	Qwen3-8B-Genomics
 Dataset	Qwen3-8B-Genomics-Dataset
 
 
-Model weights and dataset files can be found on the linked Hugging Face.
+Model weights(PEFT adapter) and dataset files can be found on the linked Hugging Face.
 
 https://huggingface.co/AnimOhene/Qwen3-8B-Genomics/tree/main
 https://huggingface.co/datasets/AnimOhene/Qwen3-8B-Genomics-Dataset/tree/main
