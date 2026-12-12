@@ -1,0 +1,38 @@
+{
+  "base_model": "Qwen/Qwen3-8B",
+  "adapter_path": "final_adapter",
+  "dataset": "clean_sft_test_dataset.jsonl",
+  "num_conversations": 87,
+  "thinking_enabled": false,
+  "quantization": "4-bit NF4",
+  "double_quantization": false,
+  "smoke_test": false,
+  "num_conversations_evaluated": 87,
+  "boundary_tokenization_fallbacks": 0,
+  "dataset_sha256": "bb5f79338a7cefc9d0d049ee91361a023fb6f45aff4ec44b141da6c6174654ab",
+  "base_model_revision": null,
+  "package_versions": {
+    "torch": "2.14.1+cu132",
+    "transformers": "5.27.0",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2"
+  },
+  "compute_dtype": "torch.bfloat16",
+  "includes_end_of_turn": true,
+  "base": {
+    "perplexity": 12.859166820245711,
+    "mean_nll": 2.55405692823827,
+    "total_nll": 156957.01446795464,
+    "total_tokens": 61454,
+    "num_responses": 347
+  },
+  "finetuned": {
+    "perplexity": 6.2356346231271615,
+    "mean_nll": 1.8302803579342641,
+    "total_nll": 112478.04911649227,
+    "total_tokens": 61454,
+    "num_responses": 347
+  },
+  "perplexity_reduction_percent": 51.50825313728987
+}

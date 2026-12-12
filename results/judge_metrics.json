@@ -1,0 +1,26 @@
+{
+    "num_conversations": 13,
+    "total_comparisons": 50,
+    "total_judge_calls": 100,
+    "judge_models": [
+        "claude-sonnet-4-6"
+    ],
+    "reference_answer_provided": false,
+    "source_paper_provided": false,
+    "bidirectional_judging": true,
+    "sft_wins": 11,
+    "base_wins": 10,
+    "ties": 11,
+    "inconsistent_judgments": 18,
+    "sft_win_rate_percent": 22.0,
+    "base_win_rate_percent": 20.0,
+    "tie_rate_percent": 22.0,
+    "inconsistency_rate_percent": 36.0,
+    "judge_consistency_percent": 64.0,
+    "sft_tie_adjusted_win_rate_percent": 51.5625,
+    "base_tie_adjusted_win_rate_percent": 48.4375,
+    "base_token_limit_count": 0,
+    "sft_token_limit_count": 0,
+    "judge_total_input_tokens": 179003,
+    "judge_total_output_tokens": 22331
+}
