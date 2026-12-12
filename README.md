@@ -42,7 +42,7 @@ snapshot_download(
 
 The dataset is versioned on Hugging Face, so a specific dataset commit can be selected using the `revision` argument for reproducible experiments.
 
-## Inference
+## Model
 
 The published model consists of a PEFT adapter and tokenizer files. The following example loads the adapter and its associated base model directly from Hugging Face:
 
